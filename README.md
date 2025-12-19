@@ -1,2 +1,2 @@
 # nanopore-nf
-Comprehensive Nanopore data analysis pipeline
+Comprehensive Single-cell Nanopore data analysis pipeline
